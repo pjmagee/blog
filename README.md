@@ -21,7 +21,7 @@ npm run preview
 ## Content
 
 - Posts live in `src/content/posts/`
-- About and Recommended pages live in `src/content/pages/`
+- The Recommended page lives in `src/content/pages/recommended.md`
 - Site metadata is in `src/data/site.ts`
 
 Post front matter:

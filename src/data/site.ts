@@ -16,8 +16,6 @@ export const site = {
   feedSize: 10,
   nav: [
     { href: "https://magaoidh.pro", label: "Portfolio", external: true },
-    { href: "https://www.linkedin.com/in/patrickmageez/", label: "LinkedIn", external: true },
-    { href: "/about", label: "About" },
     { href: "/posts", label: "Posts" },
     { href: "/tags", label: "Tags" },
   ],
